@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas Master - Prova</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+            <p>Organize suas prioridades e seja produtivo!</p>
+        </header>
+
+        <section class="task-app">
+            <form id="task-form" class="task-form">
+                <input type="text" id="new-task-input" placeholder="Digite uma nova tarefa..." required>
+                <button type="submit" id="btn-add">Adicionar</button>
+            </form>
+
+            <div class="tasks-container">
+                <ul id="lista-de-tarefas">
+                    <!-- Dinâmico pelo JS -->
+                </ul>
+            </div>
+            
+            <div class="stats">
+                <p>Total de tarefas: <span id="task-count">0</span></p>
+                <p>Tarefas concluídas: <span id="completed-count">0</span></p>
+            </div>
+        </section>
+    </main>
+    <div id="edit-modal" class="modal">
+  <div class="modal-content">
+    <h2>Editar tarefa</h2>
+    <input type="text" id="edit-input">
+    <div class="modal-actions">
+      <button id="save-edit">Salvar</button>
+      <button id="cancel-edit">Cancelar</button>
+    </div>
+  </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
